@@ -1,0 +1,4 @@
+# Core connector.py uses Python standard library only (zero external runtime dependencies).
+# Optional for Streamlit-in-Snowflake local development:
+# snowflake-snowpark-python>=1.20.0
+# streamlit>=1.36.0
